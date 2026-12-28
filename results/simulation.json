@@ -6,7 +6,7 @@
     "waitlist_rate": 0.6,
     "same_day_share": 0.15,
     "seed": 42,
-    "out": "/tmp/claude-0/-home-claude/8573973e-45f8-5925-ab75-c74112bc8411/scratchpad/sim12.json"
+    "out": "results/simulation.json"
   },
   "results": [
     {
